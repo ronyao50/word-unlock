@@ -1,0 +1,30 @@
+# dependencies & Expo cache
+node_modules/
+.expo/
+dist/
+web-build/
+
+# native generated dirs (rebuild with `npm run prebuild`, source Kotlin lives in plugins/android)
+/android/
+/ios/
+
+# signing & secrets — never commit private keys
+*.jks
+*.keystore
+*.p12
+*.pem
+key.properties
+android/local.properties
+
+# build artifacts
+*.apk
+*.aab
+
+# logs & misc
+npm-debug.*
+*.log
+*.orig.*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
